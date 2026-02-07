@@ -1,0 +1,710 @@
+/* Estilos generales - PALETA MODIFICADA */
+:root {
+    --azul-fuerte: #1e3a8a;
+    --azul-medio: #2563eb;
+    --azul-claro: #3b82f6;
+    --gris-oscuro: #1f2937;
+    --gris-medio: #4b5563;
+    --gris-claro: #9ca3af;
+    --gris-fondo: #f3f4f6;
+    --blanco: #ffffff;
+    --negro: #111827;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--gris-oscuro);
+    background-color: var(--gris-fondo);
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Barra de navegación */
+.navbar {
+    background-color: var(--blanco);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-circle {
+    width: 50px;
+    height: 50px;
+    background-color: var(--azul-fuerte);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.logo-circle i {
+    color: var(--blanco);
+    font-size: 24px;
+}
+
+.logo-text {
+    font-size: 24px;
+    color: var(--gris-oscuro);
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--gris-oscuro);
+    font-weight: 600;
+    font-size: 18px;
+    transition: color 0.3s;
+    position: relative;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--azul-medio);
+}
+
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--azul-medio);
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--gris-oscuro);
+    cursor: pointer;
+}
+
+/* Hero / Carrusel */
+.hero {
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.carousel-slide.active-slide {
+    opacity: 1;
+}
+
+.carousel-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+#slide-1 {
+    background-color: #1e3a8a;
+    background-image: linear-gradient(rgba(30, 58, 138, 0.5), rgba(30, 58, 138, 0.5)), url('../img/banner1.jpg');
+    /* o simplemente: background-image: url('../img/banner1.jpg'); */
+}
+
+#slide-2 {
+    background-color: #2563eb;
+    background-image: linear-gradient(rgba(37, 99, 235, 0.5), rgba(37, 99, 235, 0.5)), url('../img/banner2.jpg');
+}
+
+#slide-3 {
+    background-color: #3b82f6;
+    background-image: linear-gradient(rgba(59, 130, 246, 0.5), rgba(59, 130, 246, 0.5)), url('../img/banner3.jpg');
+}
+
+.carousel-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: var(--blanco);
+    width: 80%;
+    max-width: 800px;
+}
+
+.carousel-text h2 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.carousel-text p {
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.carousel-controls {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    padding: 0 20px;
+}
+
+.carousel-btn {
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: var(--blanco);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.carousel-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-indicators {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    margin: 0 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.indicator.active {
+    background-color: var(--blanco);
+}
+
+/* Secciones comunes */
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* MODIFICADO: Ribbon azul en lugar de verde */
+.blue-ribbon {
+    display: inline-block;
+    background-color: var(--azul-fuerte);
+    color: var(--blanco);
+    padding: 8px 25px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: var(--gris-oscuro);
+}
+
+/* Sección de bienvenida */
+.welcome-section {
+    padding: 80px 0;
+    background-color: var(--blanco);
+}
+
+.welcome-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.welcome-image {
+    flex: 1;
+    border-radius: 8px;
+    overflow: hidden; /* Para que la imagen no sobresalga del borde redondeado */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    height: 350px; /* Mantener altura consistente */
+}
+
+.history-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cubre todo el espacio sin distorsión */
+    object-position: center; /* Centra la imagen */
+    display: block; /* Elimina espacio inferior de imágenes inline */
+    transition: transform 0.5s ease; /* Efecto hover opcional */
+}
+
+.history-image:hover {
+    transform: scale(1.03);
+}
+
+.welcome-text {
+    flex: 1;
+}
+
+.welcome-text p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--gris-medio);
+}
+
+/* Sección de servicios */
+.services-section {
+    padding: 80px 0;
+    background-color: var(--gris-fondo);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    width: 300px;
+    height: 500px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.service-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.5s;
+}
+
+#service-1 {
+    background-color: #1e3a8a;
+    background-image: linear-gradient(rgba(30, 58, 138, 0.4), rgba(30, 58, 138, 0.4)), url('../img/asesoria1.jpg');
+}
+
+#service-2 {
+    background-color: #2563eb;
+    background-image: linear-gradient(rgba(37, 99, 235, 0.4), rgba(37, 99, 235, 0.4)), url('../img/asesoria2.jpg');
+}
+
+#service-3 {
+    background-color: #3b82f6;
+    background-image: linear-gradient(rgba(59, 130, 246, 0.4), rgba(59, 130, 246, 0.4)), url('../img/asesoria3.jpg');
+}
+
+#service-4 {
+    background-color: #1e3a8a;
+    background-image: linear-gradient(rgba(30, 58, 138, 0.4), rgba(30, 58, 138, 0.4)), url('../img/asesoria4.jpg');
+}
+
+.service-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+.service-card:hover .service-overlay {
+    opacity: 1;
+}
+
+.service-card:hover .service-image {
+    transform: scale(1.05);
+}
+
+.service-overlay h3 {
+    color: var(--blanco);
+    font-size: 24px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Sección de socios */
+.partners-section {
+    padding: 80px 0;
+    background-color: var(--blanco);
+    overflow: hidden;
+}
+
+.partners-container {
+    overflow: hidden;
+    position: relative;
+}
+
+.partners-track {
+    display: flex;
+    animation: slide 30s linear infinite;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.partners-track {
+    /* Mantener la animación */
+    display: flex;
+    animation: slide 30s linear infinite;
+}
+
+/* Para cada logo de socio en el HTML */
+.partner-logo:nth-child(1) .logo-placeholder {
+    background-image: url('../img/socio1.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent; /* Ocultar el texto */
+}
+
+.partner-logo:nth-child(2) .logo-placeholder {
+    background-image: url('../img/socio2.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo:nth-child(3) .logo-placeholder {
+    background-image: url('../img/socio3.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo:nth-child(4) .logo-placeholder {
+    background-image: url('../img/socio4.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo:nth-child(5) .logo-placeholder {
+    background-image: url('../img/socio5.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo:nth-child(6) .logo-placeholder {
+    background-image: url('../img/socio1.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo:nth-child(7) .logo-placeholder {
+    background-image: url('../img/socio2.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo:nth-child(8) .logo-placeholder {
+    background-image: url('../img/socio3.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo:nth-child(9) .logo-placeholder {
+    background-image: url('../img/socio4.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo:nth-child(10) .logo-placeholder {
+    background-image: url('../img/socio5.jpg');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+}
+
+.partner-logo {
+    flex: 0 0 20%;
+    padding: 0 25px;
+}
+
+.logo-placeholder {
+    height: 200px; /* Aumentado de 150px a 200px (33% más grande) */
+    width: 100%; /* Asegurar que ocupe todo el ancho disponible */
+    background-color: var(--gris-fondo); /* Fallback si la imagen no carga */
+    background-size: contain; /* Mostrar logo completo sin recortar */
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px; /* Bordes más redondeados */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* Sombra más pronunciada */
+    border: 2px solid #e5e7eb; /* Borde más grueso */
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transición suave */
+}
+
+.logo-placeholder:hover {
+    transform: translateY(-5px); /* Efecto de levitación */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Sombra más intensa al hover */
+    border-color: var(--azul-medio); /* Cambiar color del borde al hover */
+}
+
+.logo-placeholder span {
+    font-weight: 600;
+    color: var(--gris-oscuro);
+    font-size: 20px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--gris-oscuro);
+    color: var(--blanco);
+    padding: 60px 0 0;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.footer-section h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: var(--blanco);
+}
+
+.footer-section p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: var(--gris-claro);
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #374151;
+    border-radius: 50%;
+    color: var(--blanco);
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: var(--azul-medio);
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a, .legal-link {
+    color: var(--gris-claro);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover, .legal-link:hover {
+    color: var(--azul-claro);
+    cursor: pointer;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding: 20px 0;
+    border-top: 1px solid #374151;
+    text-align: center;
+    color: var(--gris-claro);
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .partner-logo {
+        flex: 0 0 33.333%; /* 3 logos por fila en pantallas grandes */
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 992px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .partner-logo {
+        flex: 0 0 50%; /* 2 logos por fila en tablets */
+        padding: 0 15px;
+    }
+    
+    .logo-placeholder {
+        height: 180px; /* Un poco más pequeño en tablets */
+    }
+    
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .carousel-text h2 {
+        font-size: 2.5rem;
+    }
+    
+    .carousel-text p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--blanco);
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        padding: 20px 0;
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links li {
+        margin: 10px 0;
+        text-align: center;
+    }
+    
+    .hamburger {
+        display: block;
+    }
+    
+    .welcome-content {
+        flex-direction: column;
+    }
+    
+    .welcome-image {
+        width: 100%;
+        height: 300px; /* Altura ajustada para móviles */
+    }
+    
+    .history-image {
+        object-position: center 25%; /* Ajustar posición en móviles si es necesario */
+    }
+
+    .partner-logo {
+        flex: 0 0 100%; /* 1 logo por fila en móviles */
+        max-width: 300px; /* Ancho máximo */
+        margin: 0 auto; /* Centrar */
+        padding: 0 10px;
+    }
+
+    .partners-track {
+        animation-duration: 40s; /* Más lento en móviles */
+    }
+    
+    .logo-placeholder {
+        height: 160px; /* Más pequeño en móviles */
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .carousel-text h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .carousel-text h2 {
+        font-size: 1.8rem;
+    }
+    
+    .section-header h2 {
+        font-size: 2rem;
+    }
+}

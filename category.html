@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Constructor - Categorías</title>
+    <link rel="stylesheet" href="styles/category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo-container">
+                <div class="logo-circle">
+                    <i class="fas fa-hammer"></i>
+                </div>
+                <h1 class="logo-text">El Constructor</h1>
+            </div>
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="category.html" class="active">Categorías</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Encabezado de página -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nuestras Categorías</h1>
+            <p>Explora nuestra amplia gama de productos y servicios para la construcción</p>
+        </div>
+    </section>
+
+    <!-- Sección de categorías -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="categories-grid">
+                <!-- Card 1 -->
+                <div class="category-card" data-category="ferreteria">
+                    <div class="card-front">
+                        <div class="card-image" id="cat-1"></div>
+                        <div class="card-content">
+                            <h3>Ferretería</h3>
+                            <p>Amplia variedad de herramientas y materiales</p>
+                            <button class="card-btn">Ver más <i class="fas fa-chevron-down"></i></button>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <h3>Ferretería</h3>
+                        <p>En ferretería tenemos amplia variedad de herramientas, materiales y accesorios para todo tipo de construcción. Desde herramientas manuales hasta equipos eléctricos, contamos con las mejores marcas del mercado.</p>
+                        <button class="close-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="category-card" data-category="fierros">
+                    <div class="card-front">
+                        <div class="card-image" id="cat-2"></div>
+                        <div class="card-content">
+                            <h3>Fierros de Construcción</h3>
+                            <p>Varillas, mallas y estructuras metálicas</p>
+                            <button class="card-btn">Ver más <i class="fas fa-chevron-down"></i></button>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <h3>Fierros de Construcción</h3>
+                        <p>Ofrecemos una completa línea de fierros para construcción: varillas corrugadas de diferentes calibres, mallas electrosoldadas, alambrones y estructuras metálicas personalizadas según tus necesidades.</p>
+                        <button class="close-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="category-card" data-category="tuberias">
+                    <div class="card-front">
+                        <div class="card-image" id="cat-3"></div>
+                        <div class="card-content">
+                            <h3>Tuberías</h3>
+                            <p>Sistemas de conducción para agua y desagüe</p>
+                            <button class="card-btn">Ver más <i class="fas fa-chevron-down"></i></button>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <h3>Tuberías</h3>
+                        <p>Contamos con tuberías para agua potable, desagüe, riego y sistemas industriales. Disponemos de PVC, CPVC, polietileno, hierro galvanizado y cobre en diferentes diámetros y especificaciones técnicas.</p>
+                        <button class="close-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="category-card" data-category="plasticos">
+                    <div class="card-front">
+                        <div class="card-image" id="cat-4"></div>
+                        <div class="card-content">
+                            <h3>Plásticos</h3>
+                            <p>Materiales plásticos para construcción</p>
+                            <button class="card-btn">Ver más <i class="fas fa-chevron-down"></i></button>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <h3>Plásticos</h3>
+                        <p>Ofrecemos una amplia gama de productos plásticos para construcción: polietilenos, PVC, polipropilenos, planchas, perfiles y accesorios para diferentes aplicaciones en la obra.</p>
+                        <button class="close-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                
+                <!-- Card 5 -->
+                <div class="category-card" data-category="maquinaria">
+                    <div class="card-front">
+                        <div class="card-image" id="cat-5"></div>
+                        <div class="card-content">
+                            <h3>Alquiler de Maquinaria Pesada</h3>
+                            <p>Equipos para todo tipo de proyectos</p>
+                            <button class="card-btn">Ver más <i class="fas fa-chevron-down"></i></button>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <h3>Alquiler de Maquinaria Pesada</h3>
+                        <p>Contamos con las mejores maquinarias para que tus construcciones sean más eficaces: excavadoras, cargadores frontales, retroexcavadoras, compactadores y más. Todas nuestras máquinas están en óptimas condiciones y con operadores capacitados.</p>
+                        <button class="close-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                
+                <!-- Card 6 -->
+                <div class="category-card" data-category="transporte">
+                    <div class="card-front">
+                        <div class="card-image" id="cat-6"></div>
+                        <div class="card-content">
+                            <h3>Transporte de Carga Pesada</h3>
+                            <p>Logística para materiales de construcción</p>
+                            <button class="card-btn">Ver más <i class="fas fa-chevron-down"></i></button>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <h3>Transporte de Carga Pesada</h3>
+                        <p>Brindamos servicio de transporte de carga pesada para materiales de construcción: arena, piedra, cemento, prefabricados y estructuras. Contamos con camiones de diferentes capacidades para adaptarnos a tus necesidades.</p>
+                        <button class="close-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h3>El Constructor: Distribuidora ferretera</h3>
+                <p>Acompañando y asesorando cada construcción desde 2012</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/elconstructorferreteriaventanilla/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/elconstructorventanilla/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/el-constructor-distribuidora-ferretera/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.tiktok.com/@elconstructorventanilla" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Empresa</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="category.html">Categorías</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul class="footer-links">
+                    <li><a href="#" class="legal-link">Política de Privacidad</a></li>
+                    <li><a href="#" class="legal-link">Términos y Condiciones</a></li>
+                    <li><a href="#" class="legal-link">Cookies</a></li>
+                    <li><a href="#" class="legal-link">Aviso Legal</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2023 El Constructor. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/hamburger.js"></script>
+    <script>
+        // Script para las cards de categorías
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.category-card');
+            const closeButtons = document.querySelectorAll('.close-btn');
+            
+            cards.forEach(card => {
+                const cardBtn = card.querySelector('.card-btn');
+                
+                cardBtn.addEventListener('click', function() {
+                    card.classList.add('active');
+                });
+            });
+            
+            closeButtons.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const card = this.closest('.category-card');
+                    card.classList.remove('active');
+                });
+            });
+            
+            // Cerrar card haciendo clic fuera
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.category-card.active')) {
+                    cards.forEach(card => {
+                        card.classList.remove('active');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

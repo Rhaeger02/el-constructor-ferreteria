@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Constructor - Inicio</title>
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo-container">
+                <div class="logo-circle">
+                    <i class="fas fa-hammer"></i>
+                </div>
+                <h1 class="logo-text">El Constructor</h1>
+            </div>
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="category.html">Categorías</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero con carrusel -->
+    <section class="hero">
+        <div class="carousel-container">
+            <div class="carousel-slide active-slide">
+                <div class="carousel-image" id="slide-1"></div>
+                <div class="carousel-text">
+                    <h2>Materiales de Calidad</h2>
+                    <p>Para construcciones que perduran en el tiempo</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="carousel-image" id="slide-2"></div>
+                <div class="carousel-text">
+                    <h2>Asesoría Profesional</h2>
+                    <p>Expertos en construcción para tu proyecto</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="carousel-image" id="slide-3"></div>
+                <div class="carousel-text">
+                    <h2>Servicio Integral</h2>
+                    <p>Todo para la construcción en un solo lugar</p>
+                </div>
+            </div>
+            
+            <div class="carousel-controls">
+                <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            
+            <div class="carousel-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de bienvenida -->
+    <section class="welcome-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="blue-ribbon">Bienvenidos</div>
+                <h2>Nuestra Historia</h2>
+            </div>
+            <div class="welcome-content">
+                <div class="welcome-image">
+                    <img src="img/historia.jpg" alt="El Constructor - Nuestra historia desde 2012" class="history-image">
+                </div>
+                <div class="welcome-text">
+                    <p>Este es nuestro portal de construcción, donde desde nuestra fundación en 2012 en Ventanilla, Callao, hemos estado comprometidos con el crecimiento y desarrollo de la construcción en el Perú.</p>
+                    <p>Comenzamos como un pequeño negocio familiar con la visión de proveer materiales de construcción de calidad a nuestros vecinos. Hoy, después de más de una década, nos hemos convertido en referentes del sector, expandiendo nuestros servicios y llegando a proyectos de gran envergadura.</p>
+                    <p>Nuestra misión sigue siendo la misma: brindar productos de calidad, asesoría profesional y un servicio integral que garantice el éxito de cada proyecto de construcción.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de áreas de asesoría -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="blue-ribbon">Nuestras Especialidades</div>
+                <h2>Áreas de Asesoría</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image" id="service-1"></div>
+                    <div class="service-overlay">
+                        <h3>Construcción de Viviendas</h3>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" id="service-2"></div>
+                    <div class="service-overlay">
+                        <h3>Constructoras</h3>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" id="service-3"></div>
+                    <div class="service-overlay">
+                        <h3>Carpintería Metálica</h3>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" id="service-4"></div>
+                    <div class="service-overlay">
+                        <h3>Comerciantes</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de socios -->
+    <section class="partners-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="blue-ribbon">Nuestra Red</div>
+                <h2>Principales Socios</h2>
+            </div>
+            <div class="partners-container">
+                <div class="partners-track">
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <!-- Duplicados para efecto continuo -->
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                    <div class="partner-logo">
+                        <div class="logo-placeholder">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h3>El Constructor: Distribuidora ferretera</h3>
+                <p>Acompañando y asesorando cada construcción desde 2012</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/elconstructorferreteriaventanilla/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/elconstructorventanilla/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/el-constructor-distribuidora-ferretera/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.tiktok.com/@elconstructorventanilla" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Empresa</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="category.html">Categorías</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul class="footer-links">
+                    <li><a href="#" class="legal-link">Política de Privacidad</a></li>
+                    <li><a href="#" class="legal-link">Términos y Condiciones</a></li>
+                    <li><a href="#" class="legal-link">Cookies</a></li>
+                    <li><a href="#" class="legal-link">Aviso Legal</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2023 El Constructor. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/hamburger.js"></script>
+    <script src="js/carrusel.js"></script>
+</body>
+</html>
